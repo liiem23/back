@@ -1,0 +1,51 @@
+{
+  "A": {
+    "Poly": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [34.774915, 32.063585],
+          [34.775620, 32.063585],
+          [34.775620, 32.064150],
+          [34.774915, 32.064150],
+          [34.774915, 32.063585]
+        ]
+      ]
+    },
+    "Time": "2025-10-22T08:30:00Z",
+    "Location": "Tel Aviv",
+    "Arrive_time": "2025-10-22T09:15:00Z",
+    "Truck_id": "TRK001",
+    "id": "1"
+  },
+  "B": {
+    "Time": "2025-10-22T08:45:00Z",
+    "Truck_kind": "Refrigerated",
+    "Truck_content": "Vegetables",
+    "Truck_id": "TRK001",
+    "id": "2"
+  },
+  "C": {
+    "Time": "2025-10-22T09:00:00Z",
+    "Truck_kind": "Flatbed",
+    "Truck_content": "Construction Materials",
+    "Truck_id": "TRK002",
+    "id": "3"
+  },
+  "D": {
+    "Truck_id": "TRK001",
+    "Start_time": "2025-10-22T07:45:00Z",
+    "Is_arrived": true,
+    "Truck_body": "Large"
+  },
+  "E": {
+    "Time": "2025-10-22T08:00:00Z",
+    "Truck_id": "TRK003",
+    "Truck_type": "Tanker",
+    "IsManual": false,
+    "Company_id": "CMP001"
+  },
+  "F": {
+    "Number": 42
+  }
+}
